@@ -1,0 +1,53 @@
+:root {
+  --navy: #183451;
+  --blue-light: #e0eaf3;
+  --blue: #176b9c;
+  --line: #64788d;
+  --white: #ffffff;
+  --yellow-light: #fff1d4;
+  --lane-bg: #f8fafc;
+}
+graph { background-color: var(--white); padding: 28px; gap: 58px; row-gap: 42px; }
+title { color: var(--navy); font-size: 32px; font-weight: bold; height: 54px; }
+lane { background-color: var(--lane-bg); border-color: #cbd5e1; border-width: 1px; padding: 18px; min-height: 100px; }
+lane-label { background-color: var(--navy); color: var(--white); width: 128px; font-size: 17px; font-weight: bold; }
+node { background-color: var(--blue-light); color: var(--navy); border-color: transparent; border-width: 0px; border-radius: 6px; width: 142px; height: 54px; padding: 9px; font-size: 17px; font-weight: bold; }
+node.important { background-color: var(--blue); color: var(--white); }
+node.start, node.end { background-color: var(--white); border-color: var(--navy); border-width: 2px; width: 40px; height: 40px; font-size: 14px; }
+node.end { border-width: 4px; }
+node.check, node.parallel { background-color: var(--yellow-light); border-color: #98752e; border-width: 1.5px; width: 54px; height: 54px; font-size: 23px; color: #806020; }
+label { color: var(--navy); font-size: 15px; font-weight: normal; }
+edge { stroke: var(--line); stroke-width: 1.6px; font-size: 14px; color: var(--navy); }
+
+/* Icon geometry; original image colours and aspect ratio are preserved. */
+node icon { width: 32px; gap: 8px; }
+
+/* Gantt: width is determined by sibling weights, never by CSS bar width. */
+graph.gantt { row-gap: 10px; }
+graph.gantt lane { min-height: 76px; padding: 12px; }
+graph.gantt lane-label { width: 176px; }
+period { height: 36px; padding: 3px; font-size: 16px; font-weight: bold; border-color: #ffffff; border-width: 1px; }
+period.major { background-color: var(--navy); color: var(--white); }
+period.minor { background-color: var(--blue-light); color: var(--navy); }
+graph.gantt grid { background-color: transparent; border-color: #cbd5e1; border-width: 0.7px; }
+bar { background-color: var(--blue-light); color: var(--navy); border-color: transparent; border-width: 0px; border-radius: 4px; height: 40px; padding: 6px; font-size: 16px; font-weight: bold; }
+bar.important { background-color: var(--blue); color: var(--white); }
+bar icon { width: 24px; gap: 6px; }
+
+/* Markdown table styles. */
+table { background-color: #ffffff; padding: 24px; border-collapse: collapse; }
+table th, table td { background-color: #ffffff; color: var(--navy); border-color: #cbd5e1; border-width: 1px; font-size: 18px; padding: 10px; min-height: 40px; vertical-align: middle; }
+table th { background-color: var(--navy); color: #ffffff; font-weight: bold; text-align: center; }
+table.standard td:first-child { background-color: #edf1f5; font-weight: bold; }
+table.simple th, table.simple td { background-color: #ffffff; color: var(--navy); border-width: 0px; border-bottom: 1px solid #cbd5e1; }
+table.simple th { border-bottom: 2px solid #183451; }
+table.stripe th, table.stripe td { border-width: 0px; }
+table.stripe tbody tr:nth-child(odd) td { background-color: #edf1f5; }
+table label { background-color: #edf1f5; color: var(--navy); border-radius: 4px; padding: 4px; font-size: 16px; }
+table label.turquoise-light { background-color: #edfdfc; color: #00786f; }
+table label.yellow-light { background-color: #faf8e0; color: #75721f; }
+table label.gray-light { background-color: #f6f6f6; color: #606668; }
+table label.coral-light { background-color: #fbe6e5; color: #b53e3d; }
+table label.aqua-light { background-color: #d8f4f1; color: #126b75; }
+table label.mono-light { background-color: #d9d9d9; color: #171717; }
+table td icon, table th icon { width: 24px; gap: 6px; }

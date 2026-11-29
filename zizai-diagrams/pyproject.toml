@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "zizai-diagrams"
+version = "0.7.0"
+description = "Independent horizontal swimlane, BPMN and gantt diagram engine"
+requires-python = ">=3.10"
+dependencies = ["python-pptx>=1.0,<2", "Pillow>=9", "defusedxml>=0.7"]
+[project.optional-dependencies]
+svg = ["CairoSVG>=2.7,<3"]
+[project.scripts]
+zizai-diagrams = "zizai_diagrams.__main__:main"
+[tool.setuptools.package-data]
+zizai_diagrams = ["*.css", "assets/icons/*.svg", "assets/icons/*/*.svg", "assets/icons/*.json", "assets/icons/*.md", "assets/icons/*.txt", "assets/fallback/*.png", "assets/fallback/*/*.png"]
