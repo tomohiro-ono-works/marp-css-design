@@ -1,0 +1,20 @@
+/* Layout and visual styles reproduced from the reference image. */
+graph.gantt { padding: 16px; row-gap: 6px; }
+graph.gantt title { width: 220px; height: 38px; font-size: 22px; background-color: #808080; color: #ffffff; border-radius: 13px; }
+graph.gantt lane { background-color: #ffffff; border-color: #bcbcbc; min-height: 74px; padding: 5px; }
+graph.gantt lane-label { width: 162px; background-color: #808080; color: #ffffff; font-size: 18px; padding: 6px; border-color: #bcbcbc; border-width: 1px; }
+period.major { height: 34px; background-color: #808080; color: #ffffff; font-size: 18px; border-color: #bcbcbc; }
+period.minor { height: 34px; background-color: #f2f2f2; color: #333333; border-color: #bcbcbc; }
+period.major.focus { background-color: #ff4975; }
+period.major.focus period.minor { background-color: #ffdde5; }
+graph.gantt grid { border-color: #bcbcbc; }
+period.major.focus grid { background-color: #fff2f5; }
+bar { height: 62px; shape: arrow; border-radius: 0px; padding: 3px; font-size: 17px; border-width: 1px; }
+bar.marker { shape: square; height: 15px; background-color: #ff4975; border-style: none; color: #333333; font-size: 14px; label-position: bottom; label-width: 220px; label-height: 43px; label-gap: 2px; padding: 1px; }
+bar.grant2 { color: #ff4975; font-size: 16px; label-width: 260px; }
+bar.launch { shape: circle; height: 12px; label-width: 210px; label-height: 50px; font-size: 14px; }
+bar.pink { background-color: #ffd5e0; color: #ff4975; border-color: #ff4975; font-size: 15px; }
+bar.blue { background-color: #becdeb; color: #3e70d0; border-color: #3e70d0; font-size: 17px; }
+bar.planned { border-style: dashed; background-opacity: 0.48; }
+bar.grant1 { label-width: 150px; font-size: 12px; }
+bar.launch { font-size: 13px; }

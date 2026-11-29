@@ -1,0 +1,1151 @@
+[
+  {
+    "width": 1280,
+    "height": 720,
+    "shapes": [
+      {
+        "kind": "rect",
+        "x": 26.009,
+        "y": 252.25,
+        "w": 1227.983,
+        "h": 92.888,
+        "fill": "F8FAFC",
+        "radius": 0.0,
+        "borderColor": "CBD5E1",
+        "borderWidth": 0.929,
+        "shadow": false,
+        "name": "Lane L01",
+        "layer": "background"
+      },
+      {
+        "kind": "rect",
+        "x": 26.009,
+        "y": 252.25,
+        "w": 118.897,
+        "h": 92.888,
+        "fill": "183451",
+        "radius": 0.0,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "Lane label L01",
+        "layer": "background"
+      },
+      {
+        "kind": "rect",
+        "x": 26.009,
+        "y": 345.138,
+        "w": 1227.983,
+        "h": 92.888,
+        "fill": "F8FAFC",
+        "radius": 0.0,
+        "borderColor": "CBD5E1",
+        "borderWidth": 0.929,
+        "shadow": false,
+        "name": "Lane L02",
+        "layer": "background"
+      },
+      {
+        "kind": "rect",
+        "x": 26.009,
+        "y": 345.138,
+        "w": 118.897,
+        "h": 92.888,
+        "fill": "183451",
+        "radius": 0.0,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "Lane label L02",
+        "layer": "background"
+      },
+      {
+        "kind": "rect",
+        "x": 26.009,
+        "y": 438.026,
+        "w": 1227.983,
+        "h": 92.888,
+        "fill": "F8FAFC",
+        "radius": 0.0,
+        "borderColor": "CBD5E1",
+        "borderWidth": 0.929,
+        "shadow": false,
+        "name": "Lane L03",
+        "layer": "background"
+      },
+      {
+        "kind": "rect",
+        "x": 26.009,
+        "y": 438.026,
+        "w": 118.897,
+        "h": 92.888,
+        "fill": "183451",
+        "radius": 0.0,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "Lane label L03",
+        "layer": "background"
+      },
+      {
+        "kind": "rect",
+        "x": 167.199,
+        "y": 273.614,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T01",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 1096.081,
+        "y": 273.614,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T06",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 352.975,
+        "y": 366.502,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T02",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 538.752,
+        "y": 366.502,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "176B9C",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T03",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 724.528,
+        "y": 459.39,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T04",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 910.305,
+        "y": 459.39,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T05",
+        "layer": "node"
+      }
+    ],
+    "texts": [
+      {
+        "x": 26.009,
+        "y": 195.885,
+        "w": 1227.983,
+        "h": 36.561,
+        "fontSize": 29.724,
+        "text": "データ分析業務",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "Title",
+        "center": false
+      },
+      {
+        "x": 26.009,
+        "y": 288.982,
+        "w": 118.897,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "依頼者",
+        "bold": true,
+        "color": "FFFFFF",
+        "fontFamily": "Meiryo",
+        "name": "Lane label L01",
+        "center": true
+      },
+      {
+        "x": 26.009,
+        "y": 381.871,
+        "w": 118.897,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "データ担当",
+        "bold": true,
+        "color": "FFFFFF",
+        "fontFamily": "Meiryo",
+        "name": "Lane label L02",
+        "center": true
+      },
+      {
+        "x": 26.009,
+        "y": 474.759,
+        "w": 118.897,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "分析担当",
+        "bold": true,
+        "color": "FFFFFF",
+        "fontFamily": "Meiryo",
+        "name": "Lane label L03",
+        "center": true
+      },
+      {
+        "x": 175.559,
+        "y": 288.982,
+        "w": 115.181,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "分析依頼",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "T01",
+        "center": true
+      },
+      {
+        "x": 1104.441,
+        "y": 288.982,
+        "w": 115.181,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "結果確認",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "T06",
+        "center": true
+      },
+      {
+        "x": 361.335,
+        "y": 381.871,
+        "w": 115.181,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "要件整理",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "T02",
+        "center": true
+      },
+      {
+        "x": 547.112,
+        "y": 381.871,
+        "w": 115.181,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "データ抽出",
+        "bold": true,
+        "color": "FFFFFF",
+        "fontFamily": "Meiryo",
+        "name": "T03",
+        "center": true
+      },
+      {
+        "x": 732.888,
+        "y": 474.759,
+        "w": 115.181,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "データ分析",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "T04",
+        "center": true
+      },
+      {
+        "x": 918.665,
+        "y": 474.759,
+        "w": 115.181,
+        "h": 19.423,
+        "fontSize": 15.791,
+        "text": "資料作成",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "T05",
+        "center": true
+      }
+    ],
+    "images": [],
+    "connectors": [
+      {
+        "source": "T01",
+        "target": "T02",
+        "points": [
+          [
+            299.1,
+            298.694
+          ],
+          [
+            339.971,
+            298.694
+          ],
+          [
+            339.971,
+            391.582
+          ],
+          [
+            352.975,
+            391.582
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.486,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      },
+      {
+        "source": "T02",
+        "target": "T03",
+        "points": [
+          [
+            484.877,
+            391.582
+          ],
+          [
+            538.752,
+            391.582
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.486,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      },
+      {
+        "source": "T03",
+        "target": "T04",
+        "points": [
+          [
+            670.653,
+            391.582
+          ],
+          [
+            711.524,
+            391.582
+          ],
+          [
+            711.524,
+            484.47
+          ],
+          [
+            724.528,
+            484.47
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.486,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      },
+      {
+        "source": "T04",
+        "target": "T05",
+        "points": [
+          [
+            856.43,
+            484.47
+          ],
+          [
+            910.305,
+            484.47
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.486,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      },
+      {
+        "source": "T05",
+        "target": "T06",
+        "points": [
+          [
+            1042.206,
+            484.47
+          ],
+          [
+            1083.077,
+            484.47
+          ],
+          [
+            1083.077,
+            298.694
+          ],
+          [
+            1096.081,
+            298.694
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.486,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      }
+    ],
+    "warnings": [],
+    "nodes": {
+      "T01": {
+        "kind": "rect",
+        "x": 167.199,
+        "y": 273.614,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T01",
+        "layer": "node",
+        "rank": 0,
+        "lane": "L01",
+        "type": "node",
+        "attrs": {
+          "label": "分析依頼"
+        }
+      },
+      "T06": {
+        "kind": "rect",
+        "x": 1096.081,
+        "y": 273.614,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T06",
+        "layer": "node",
+        "rank": 5,
+        "lane": "L01",
+        "type": "node",
+        "attrs": {
+          "label": "結果確認"
+        }
+      },
+      "T02": {
+        "kind": "rect",
+        "x": 352.975,
+        "y": 366.502,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T02",
+        "layer": "node",
+        "rank": 1,
+        "lane": "L02",
+        "type": "node",
+        "attrs": {
+          "label": "要件整理"
+        }
+      },
+      "T03": {
+        "kind": "rect",
+        "x": 538.752,
+        "y": 366.502,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "176B9C",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T03",
+        "layer": "node",
+        "rank": 2,
+        "lane": "L02",
+        "type": "node",
+        "attrs": {
+          "label": "データ抽出",
+          "detail": "task03.md",
+          "class": "important"
+        }
+      },
+      "T04": {
+        "kind": "rect",
+        "x": 724.528,
+        "y": 459.39,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T04",
+        "layer": "node",
+        "rank": 3,
+        "lane": "L03",
+        "type": "node",
+        "attrs": {
+          "label": "データ分析"
+        }
+      },
+      "T05": {
+        "kind": "rect",
+        "x": 910.305,
+        "y": 459.39,
+        "w": 131.901,
+        "h": 50.16,
+        "fill": "E0EAF3",
+        "radius": 5.573,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "T05",
+        "layer": "node",
+        "rank": 4,
+        "lane": "L03",
+        "type": "node",
+        "attrs": {
+          "label": "資料作成"
+        }
+      }
+    },
+    "type": "swimlane",
+    "title": "データ分析業務",
+    "background": "FFFFFF",
+    "scale": 0.9288824383164006
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "shapes": [
+      {
+        "kind": "ellipse",
+        "x": 57.478,
+        "y": 312.47,
+        "w": 44.214,
+        "h": 44.214,
+        "fill": "FFFFFF",
+        "radius": 6.632,
+        "borderColor": "183451",
+        "borderWidth": 2.211,
+        "shadow": false,
+        "name": "S01",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 165.803,
+        "y": 304.732,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D01",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 386.874,
+        "y": 304.732,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D02",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 607.945,
+        "y": 304.732,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D03",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 952.815,
+        "y": 410.846,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D04",
+        "layer": "node"
+      },
+      {
+        "kind": "rect",
+        "x": 952.815,
+        "y": 304.732,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D05",
+        "layer": "node"
+      },
+      {
+        "kind": "diamond",
+        "x": 829.016,
+        "y": 304.732,
+        "w": 59.689,
+        "h": 59.689,
+        "fill": "FFF1D4",
+        "radius": 6.632,
+        "borderColor": "98752E",
+        "borderWidth": 1.658,
+        "shadow": false,
+        "name": "G01",
+        "layer": "node"
+      },
+      {
+        "kind": "ellipse",
+        "x": 1173.886,
+        "y": 312.47,
+        "w": 44.214,
+        "h": 44.214,
+        "fill": "FFFFFF",
+        "radius": 6.632,
+        "borderColor": "183451",
+        "borderWidth": 4.421,
+        "shadow": false,
+        "name": "E01",
+        "layer": "node"
+      }
+    ],
+    "texts": [
+      {
+        "x": 30.95,
+        "y": 208.92,
+        "w": 1218.1,
+        "h": 43.507,
+        "fontSize": 35.371,
+        "text": "データ抽出",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "Title",
+        "center": false
+      },
+      {
+        "x": 175.751,
+        "y": 323.02,
+        "w": 137.064,
+        "h": 23.113,
+        "fontSize": 18.791,
+        "text": "テーブル特定",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "D01",
+        "center": true
+      },
+      {
+        "x": 396.822,
+        "y": 323.02,
+        "w": 137.064,
+        "h": 23.113,
+        "fontSize": 18.791,
+        "text": "SQL作成",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "D02",
+        "center": true
+      },
+      {
+        "x": 617.893,
+        "y": 323.02,
+        "w": 137.064,
+        "h": 23.113,
+        "fontSize": 18.791,
+        "text": "ドライラン",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "D03",
+        "center": true
+      },
+      {
+        "x": 962.763,
+        "y": 429.134,
+        "w": 137.064,
+        "h": 23.113,
+        "fontSize": 18.791,
+        "text": "SQL修正",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "D04",
+        "center": true
+      },
+      {
+        "x": 962.763,
+        "y": 323.02,
+        "w": 137.064,
+        "h": 23.113,
+        "fontSize": 18.791,
+        "text": "SQL実行",
+        "bold": true,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "D05",
+        "center": true
+      },
+      {
+        "x": 838.964,
+        "y": 318.942,
+        "w": 39.793,
+        "h": 31.27,
+        "fontSize": 25.423,
+        "text": "×",
+        "bold": true,
+        "color": "806020",
+        "fontFamily": "Meiryo",
+        "name": "G01 symbol",
+        "center": true
+      },
+      {
+        "x": 767.116,
+        "y": 280.166,
+        "w": 183.489,
+        "h": 20.394,
+        "fontSize": 16.58,
+        "text": "実行可能？",
+        "bold": false,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "G01 label",
+        "center": true
+      },
+      {
+        "x": 882.073,
+        "y": 311.796,
+        "w": 77.375,
+        "h": 19.034,
+        "fontSize": 15.475,
+        "text": "OK",
+        "bold": false,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "Edge 5 label",
+        "center": true
+      },
+      {
+        "x": 889.81,
+        "y": 417.909,
+        "w": 77.375,
+        "h": 19.034,
+        "fontSize": 15.475,
+        "text": "NG",
+        "bold": false,
+        "color": "183451",
+        "fontFamily": "Meiryo",
+        "name": "Edge 6 label",
+        "center": true
+      }
+    ],
+    "images": [],
+    "connectors": [
+      {
+        "source": "S01",
+        "target": "D01",
+        "points": [
+          [
+            101.693,
+            334.577
+          ],
+          [
+            165.803,
+            334.577
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.769,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      },
+      {
+        "source": "D01",
+        "target": "D02",
+        "points": [
+          [
+            322.763,
+            334.577
+          ],
+          [
+            386.874,
+            334.577
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.769,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      },
+      {
+        "source": "D02",
+        "target": "D03",
+        "points": [
+          [
+            543.834,
+            334.577
+          ],
+          [
+            607.945,
+            334.577
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.769,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      },
+      {
+        "source": "D03",
+        "target": "G01",
+        "points": [
+          [
+            764.905,
+            334.577
+          ],
+          [
+            829.016,
+            334.577
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.769,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      },
+      {
+        "source": "G01",
+        "target": "D05",
+        "points": [
+          [
+            888.705,
+            334.577
+          ],
+          [
+            952.815,
+            334.577
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.769,
+        "arrow": "end",
+        "feedback": false,
+        "label": "OK"
+      },
+      {
+        "source": "G01",
+        "target": "D04",
+        "points": [
+          [
+            888.705,
+            334.577
+          ],
+          [
+            904.18,
+            334.577
+          ],
+          [
+            904.18,
+            440.691
+          ],
+          [
+            952.815,
+            440.691
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.769,
+        "arrow": "end",
+        "feedback": false,
+        "label": "NG"
+      },
+      {
+        "source": "D04",
+        "target": "D03",
+        "points": [
+          [
+            1109.775,
+            440.691
+          ],
+          [
+            1125.25,
+            440.691
+          ],
+          [
+            1125.25,
+            479.378
+          ],
+          [
+            592.47,
+            479.378
+          ],
+          [
+            592.47,
+            334.577
+          ],
+          [
+            607.945,
+            334.577
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.769,
+        "arrow": "end",
+        "feedback": true,
+        "label": ""
+      },
+      {
+        "source": "D05",
+        "target": "E01",
+        "points": [
+          [
+            1109.775,
+            334.577
+          ],
+          [
+            1173.886,
+            334.577
+          ]
+        ],
+        "color": "64788D",
+        "width": 1.769,
+        "arrow": "end",
+        "feedback": false,
+        "label": ""
+      }
+    ],
+    "warnings": [],
+    "nodes": {
+      "S01": {
+        "kind": "ellipse",
+        "x": 57.478,
+        "y": 312.47,
+        "w": 44.214,
+        "h": 44.214,
+        "fill": "FFFFFF",
+        "radius": 6.632,
+        "borderColor": "183451",
+        "borderWidth": 2.211,
+        "shadow": false,
+        "name": "S01",
+        "layer": "node",
+        "rank": 0,
+        "lane": null,
+        "type": "start",
+        "attrs": {}
+      },
+      "D01": {
+        "kind": "rect",
+        "x": 165.803,
+        "y": 304.732,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D01",
+        "layer": "node",
+        "rank": 1,
+        "lane": null,
+        "type": "node",
+        "attrs": {
+          "label": "テーブル特定"
+        }
+      },
+      "D02": {
+        "kind": "rect",
+        "x": 386.874,
+        "y": 304.732,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D02",
+        "layer": "node",
+        "rank": 2,
+        "lane": null,
+        "type": "node",
+        "attrs": {
+          "label": "SQL作成"
+        }
+      },
+      "D03": {
+        "kind": "rect",
+        "x": 607.945,
+        "y": 304.732,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D03",
+        "layer": "node",
+        "rank": 3,
+        "lane": null,
+        "type": "node",
+        "attrs": {
+          "label": "ドライラン"
+        }
+      },
+      "D04": {
+        "kind": "rect",
+        "x": 952.815,
+        "y": 410.846,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D04",
+        "layer": "node",
+        "rank": 5,
+        "lane": null,
+        "type": "node",
+        "attrs": {
+          "label": "SQL修正"
+        }
+      },
+      "D05": {
+        "kind": "rect",
+        "x": 952.815,
+        "y": 304.732,
+        "w": 156.96,
+        "h": 59.689,
+        "fill": "E0EAF3",
+        "radius": 6.632,
+        "borderColor": null,
+        "borderWidth": 0.0,
+        "shadow": false,
+        "name": "D05",
+        "layer": "node",
+        "rank": 5,
+        "lane": null,
+        "type": "node",
+        "attrs": {
+          "label": "SQL実行"
+        }
+      },
+      "G01": {
+        "kind": "diamond",
+        "x": 829.016,
+        "y": 304.732,
+        "w": 59.689,
+        "h": 59.689,
+        "fill": "FFF1D4",
+        "radius": 6.632,
+        "borderColor": "98752E",
+        "borderWidth": 1.658,
+        "shadow": false,
+        "name": "G01",
+        "layer": "node",
+        "rank": 4,
+        "lane": null,
+        "type": "check",
+        "attrs": {
+          "label": "実行可能？"
+        }
+      },
+      "E01": {
+        "kind": "ellipse",
+        "x": 1173.886,
+        "y": 312.47,
+        "w": 44.214,
+        "h": 44.214,
+        "fill": "FFFFFF",
+        "radius": 6.632,
+        "borderColor": "183451",
+        "borderWidth": 4.421,
+        "shadow": false,
+        "name": "E01",
+        "layer": "node",
+        "rank": 6,
+        "lane": null,
+        "type": "end",
+        "attrs": {}
+      }
+    },
+    "type": "bpmn",
+    "title": "データ抽出",
+    "background": "FFFFFF",
+    "scale": 1.1053540587219344
+  }
+]
